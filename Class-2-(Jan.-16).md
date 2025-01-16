@@ -15,6 +15,16 @@ Key Terms / Definitions:
    * Computed directly from sample data
  * **Parameter:** A numerical summary of a _population_
    * Usually inferred from the sample statistic and rarely computed directly
+Key Terms / Definitions (Bias Related):
+ * **Sampling Bias:** Form of bias that exists when the technique used to sample a population favors one group over another
+ * **Undercoverage:** Form of bias that occurs when a proportion of one segment of a population is lower in the sample than the population
+ * **Convince Sampling:** Form of bias that occurs when individuals are sampled based on how cheap/easy it is for the researcher
+ * **Non-Response Bias:** Form of bias that occurs when certain types / groups of individuals are less likely to respond due to the nature of the survey
+   * (I.E: A phone survey is more likely to get people who are at home and respond to the phone, and less likely to get people who are out and about)
+ * **Response Bias:** Form of bias that occurs when the answers on a survey don't reflect the true feelings of the respondent
+   * **Interviewer Error:** Individuals may be less likely to respond honestly based on the interviewer's skill / tone / etc
+   * **Misrepresented Answers:** Individuals may tend to answer certain types of answers dishonestly
+   * **Wording of Questions:** Questions may be worded in a confusing / biased / non-neutral way which skews answers
 Key Terms / Definitions (Variable Related):
  * **Variable:** A characteristic that can be determined for each individual in the population
    * (I.E: Height of a person)

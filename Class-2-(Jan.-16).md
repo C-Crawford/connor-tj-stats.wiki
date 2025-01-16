@@ -53,4 +53,4 @@ Random Sampling: The process of using chance to select individuals from a popula
  * Simple Random Sampling: A method of random sampling where any subset of the population is equally likely to be chosen
  * Sampling with Replacement: When an individual is chosen, they are 'put back' into the population and can be chosen again
  * Sampling without Replacement: If an individual is chosen, they can't be chosen again
- * * Sampling is typically done _without_ replacement
+   * Sampling is typically done _without_ replacement

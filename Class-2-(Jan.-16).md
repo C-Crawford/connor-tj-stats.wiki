@@ -15,6 +15,7 @@ Key Terms / Definitions:
    * Computed directly from sample data
  * **Parameter:** A numerical summary of a _population_
    * Usually inferred from the sample statistic and rarely computed directly
+Key Terms / Definitions (Variable Related):
  * **Variable:** A characteristic that can be determined for each individual in the population
    * (I.E: Height of a person)
  * **Data:** The observed values of the variable
@@ -23,6 +24,10 @@ Key Terms / Definitions:
    * (I.E: Eye color)
  * **Numerical / Quantitative Variable:** A variable that can be numerically measured
    * (I.E: Hair Length)
+ * **Continuous Variable:** A quantitative variable that can be measured to an arbitrary degree of accuracy
+   * (I.E: Area of a city)
+ * **Discrete Variable:** A quantitative variable that can be fully determined by counting
+   * (I.E: Number of people in a city)
 
 ---
 
@@ -43,4 +48,9 @@ How is Statistics Done
 
 ---
 
-Data and Sampling
+Random Sampling: The process of using chance to select individuals from a population
+ * Motivation: Using chance is an unbiased way to select a sample, which helps ensure that it is representative of the population
+ * Simple Random Sampling: A method of random sampling where any subset of the population is equally likely to be chosen
+ * Sampling with Replacement: When an individual is chosen, they are 'put back' into the population and can be chosen again
+ * Sampling without Replacement: If an individual is chosen, they can't be chosen again
+ * * Sampling is typically done _without_ replacement

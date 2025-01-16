@@ -6,7 +6,7 @@ Varieties:
 
 Key Terms / Definitions:
  * **Population:** The entire group being studied 
- * * (I.E: All American males above 30)
+   * (I.E: All American males above 30)
  * **Individual:** Single person / item out of the population 
  * * (I.E: Joe, an 43-year old American)
  * **Sample:** A subset / group of individuals out of the population 

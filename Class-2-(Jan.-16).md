@@ -15,8 +15,7 @@ Key Terms / Definitions:
  * * Computed directly from sample data
  * Parameter: A numerical summary of a _population_
  * * Usually inferred from the sample statistic and rarely computed directly
-
-
+-
  * Variable: A characteristic that can be determined for each individual in the population
  * * (I.E: Height of a person)
  * Data: The observed values of the variable

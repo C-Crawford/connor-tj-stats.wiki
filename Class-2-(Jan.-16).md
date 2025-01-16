@@ -5,24 +5,23 @@ Varieties:
  * Inferential Statistics: The process of drawing conclusions from data.
 
 Key Terms / Definitions:
- * Population: The entire group being studied 
+ * **Population:** The entire group being studied 
  * * (I.E: All American males above 30)
- * Individual: Single person / item out of the population 
+ * **Individual:** Single person / item out of the population 
  * * (I.E: Joe, an 43-year old American)
- * Sample: A subset / group of individuals out of the population 
+ * **Sample:** A subset / group of individuals out of the population 
  * * (I.E: The 300 American males above 30 we could get our hands on)
- * A Statistic: A numerical summary of a _sample_
+ * **A Statistic:** A numerical summary of a _sample_
  * * Computed directly from sample data
- * Parameter: A numerical summary of a _population_
+ * **Parameter:** A numerical summary of a _population_
  * * Usually inferred from the sample statistic and rarely computed directly
--
- * Variable: A characteristic that can be determined for each individual in the population
+ * **Variable:** A characteristic that can be determined for each individual in the population
  * * (I.E: Height of a person)
- * Data: The observed values of the variable
+ * **Data:** The observed values of the variable
  * * (I.E: Various heights of the sample)
- * Categorical / Qualitative Variable: A variable that places an individual in a category
+ * **Categorical / Qualitative Variable:** A variable that places an individual in a category
  * * (I.E: Eye color)
- * Numerical / Quantitative Variable: A variable that can be numerically measured
+ * **Numerical / Quantitative Variable:** A variable that can be numerically measured
  * * (I.E: Hair Length)
 
 ---

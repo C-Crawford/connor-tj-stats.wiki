@@ -1,0 +1,1 @@
+Or means add, And means multiply.
